@@ -1,0 +1,17 @@
+[project]
+name = "new-age-chess-backend"
+version = "0.1.0"
+description = "Backend for New Age Chess"
+readme = "README.md"
+
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "pydantic>=2.14.4",
+    "uvicorn>=0.54.0",
+]
+
+ # new-age-chess-backend = "new_age_chess_backend:main"
+
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
